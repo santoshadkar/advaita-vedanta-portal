@@ -1,0 +1,199 @@
+export type CatalogEntry = {
+  slug: string;
+  title: string;
+  sanskrit: string;
+  note?: string;
+  available: boolean;
+};
+
+export const upanishadCatalog: CatalogEntry[] = [
+  { slug: "isha-upanishad", title: "Isha Upanishad", sanskrit: "ईशोपनिषद्", available: true },
+  { slug: "kena-upanishad", title: "Kena Upanishad", sanskrit: "केनोपनिषद्", available: false },
+  { slug: "katha-upanishad", title: "Katha Upanishad", sanskrit: "कठोपनिषद्", available: false },
+  {
+    slug: "prashna-upanishad",
+    title: "Prashna Upanishad",
+    sanskrit: "प्रश्नोपनिषद्",
+    available: false,
+  },
+  {
+    slug: "mundaka-upanishad",
+    title: "Mundaka Upanishad",
+    sanskrit: "मुण्डकोपनिषद्",
+    available: false,
+  },
+  {
+    slug: "mandukya-upanishad",
+    title: "Mandukya Upanishad",
+    sanskrit: "माण्डूक्योपनिषद्",
+    available: false,
+  },
+  {
+    slug: "taittiriya-upanishad",
+    title: "Taittiriya Upanishad",
+    sanskrit: "तैत्तिरीयोपनिषद्",
+    available: false,
+  },
+  {
+    slug: "aitareya-upanishad",
+    title: "Aitareya Upanishad",
+    sanskrit: "ऐतरेयोपनिषद्",
+    available: false,
+  },
+  {
+    slug: "chandogya-upanishad",
+    title: "Chandogya Upanishad",
+    sanskrit: "छान्दोग्योपनिषद्",
+    available: false,
+  },
+  {
+    slug: "brihadaranyaka-upanishad",
+    title: "Brihadaranyaka Upanishad",
+    sanskrit: "बृहदारण्यकोपनिषद्",
+    available: false,
+  },
+  {
+    slug: "svetasvatara-upanishad",
+    title: "Svetasvatara Upanishad",
+    sanskrit: "श्वेताश्वतरोपनिषद्",
+    available: false,
+  },
+];
+
+export const gitaCatalog: CatalogEntry[] = [
+  {
+    slug: "gita-chapter-1",
+    title: "Chapter 1 — The Despondency of Arjuna",
+    sanskrit: "अर्जुनविषादयोगः",
+    available: true,
+  },
+  {
+    slug: "gita-chapter-2",
+    title: "Chapter 2 — Sankhya Yoga",
+    sanskrit: "साङ्ख्ययोगः",
+    available: true,
+  },
+  {
+    slug: "gita-chapter-3",
+    title: "Chapter 3 — Karma Yoga",
+    sanskrit: "कर्मयोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-4",
+    title: "Chapter 4 — Jnana Karma Sannyasa Yoga",
+    sanskrit: "ज्ञानकर्मसंन्यासयोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-5",
+    title: "Chapter 5 — Karma Sannyasa Yoga",
+    sanskrit: "कर्मसंन्यासयोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-6",
+    title: "Chapter 6 — Dhyana Yoga",
+    sanskrit: "ध्यानयोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-7",
+    title: "Chapter 7 — Jnana Vijnana Yoga",
+    sanskrit: "ज्ञानविज्ञानयोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-8",
+    title: "Chapter 8 — Akshara Brahma Yoga",
+    sanskrit: "अक्षरब्रह्मयोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-9",
+    title: "Chapter 9 — Raja Vidya Raja Guhya Yoga",
+    sanskrit: "राजविद्याराजगुह्ययोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-10",
+    title: "Chapter 10 — Vibhuti Yoga",
+    sanskrit: "विभूतियोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-11",
+    title: "Chapter 11 — Vishvarupa Darshana Yoga",
+    sanskrit: "विश्वरूपदर्शनयोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-12",
+    title: "Chapter 12 — Bhakti Yoga",
+    sanskrit: "भक्तियोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-13",
+    title: "Chapter 13 — Kshetra Kshetrajna Vibhaga Yoga",
+    sanskrit: "क्षेत्रक्षेत्रज्ञविभागयोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-14",
+    title: "Chapter 14 — Gunatraya Vibhaga Yoga",
+    sanskrit: "गुणत्रयविभागयोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-15",
+    title: "Chapter 15 — Purushottama Yoga",
+    sanskrit: "पुरुषोत्तमयोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-16",
+    title: "Chapter 16 — Daivasura Sampad Vibhaga Yoga",
+    sanskrit: "दैवासुरसम्पद्विभागयोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-17",
+    title: "Chapter 17 — Shraddhatraya Vibhaga Yoga",
+    sanskrit: "श्रद्धात्रयविभागयोगः",
+    available: false,
+  },
+  {
+    slug: "gita-chapter-18",
+    title: "Chapter 18 — Moksha Sannyasa Yoga",
+    sanskrit: "मोक्षसंन्यासयोगः",
+    available: false,
+  },
+];
+
+export const worksCatalog: CatalogEntry[] = [
+  {
+    slug: "vivekachudamani",
+    title: "Vivekachudamani",
+    sanskrit: "विवेकचूडामणि",
+    note: "attributed to Adi Shankaracharya",
+    available: false,
+  },
+  {
+    slug: "atma-bodha",
+    title: "Atma Bodha",
+    sanskrit: "आत्मबोधः",
+    note: "attributed to Adi Shankaracharya",
+    available: false,
+  },
+  {
+    slug: "upadesha-sahasri",
+    title: "Upadesha Sahasri",
+    sanskrit: "उपदेशसाहस्री",
+    note: "Adi Shankaracharya's only prose work of undisputed authenticity",
+    available: false,
+  },
+];
+
+export const brahmaSutrasNote =
+  "The Brahma Sutras (ब्रह्मसूत्राणि), attributed to Badarayana, are next on the list to add to the Library in full, alongside Shankaracharya's commentary on them.";
