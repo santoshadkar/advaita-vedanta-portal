@@ -14,13 +14,9 @@ export default function ContactPage() {
           please reach out.
         </p>
         <p>
-          <a href="mailto:contact@example.com" className="font-medium">
-            contact@example.com
+          <a href="mailto:santoshanand.adkar@gmail.com" className="font-medium">
+            santoshanand.adkar@gmail.com
           </a>
-        </p>
-        <p className="text-foreground-muted text-sm">
-          (Placeholder address — replace with your preferred contact email before this site goes
-          live.)
         </p>
       </article>
     </div>
