@@ -1,4 +1,4 @@
-import Groq from "groq-sdk";
+import OpenAI from "openai";
 import { NextRequest } from "next/server";
 import { retrieve } from "@/lib/retrieval";
 
@@ -30,9 +30,11 @@ function isValidMessages(value: unknown): value is ChatMessage[] {
 }
 
 export async function POST(req: NextRequest) {
-  if (!process.env.GROQ_API_KEY) {
+  if (!process.env.OPENROUTER_API_KEY) {
     return new Response(
-      JSON.stringify({ error: "The Ask feature isn't configured yet (missing GROQ_API_KEY)." }),
+      JSON.stringify({
+        error: "The Ask feature isn't configured yet (missing OPENROUTER_API_KEY).",
+      }),
       { status: 500, headers: { "Content-Type": "application/json" } },
     );
   }
@@ -61,12 +63,15 @@ export async function POST(req: NextRequest) {
         .join("\n\n")
     : "(No closely matching passages were found in the site's content for this question.)";
 
-  const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
+  const client = new OpenAI({
+    apiKey: process.env.OPENROUTER_API_KEY,
+    baseURL: "https://openrouter.ai/api/v1",
+  });
 
   let stream;
   try {
-    stream = await groq.chat.completions.create({
-      model: process.env.GROQ_MODEL || "openai/gpt-oss-120b",
+    stream = await client.chat.completions.create({
+      model: process.env.OPENROUTER_MODEL || "anthropic/claude-haiku-4.5",
       max_tokens: 1024,
       stream: true,
       messages: [
@@ -77,7 +82,8 @@ export async function POST(req: NextRequest) {
         ...messages.slice(-10).map((m) => ({ role: m.role, content: m.content })),
       ],
     });
-  } catch {
+  } catch (err) {
+    console.error("OpenRouter request failed:", err);
     return new Response(JSON.stringify({ error: "Failed to reach the model." }), { status: 502 });
   }
 
