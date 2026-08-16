@@ -67,7 +67,7 @@ export default function SourcesPage() {
 
         <section>
           <h2 className="font-serif-reading text-foreground text-2xl font-semibold">
-            Bhagavad Gita, Chapters 1–2
+            Bhagavad Gita, Chapters 1–18
           </h2>
           <dl className="text-foreground-muted mt-4 space-y-2 text-sm leading-relaxed">
             <div>

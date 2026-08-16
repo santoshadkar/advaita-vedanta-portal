@@ -17,10 +17,9 @@ export default function AboutPage() {
         </p>
         <p>
           It is a work in progress. The Learn section and Glossary are complete for the levels
-          published so far; the Library currently has the Isha Upanishad and the first two chapters
-          of the Bhagavad Gita fully populated as a working example of the site's pattern, with the
-          remaining Upanishads, Gita chapters, the Brahma Sutras, and Shankaracharya's independent
-          works to follow.
+          published so far; the Library currently has the Isha Upanishad and the complete Bhagavad
+          Gita (all eighteen chapters) fully populated, with the remaining Upanishads, the Brahma
+          Sutras, and Shankaracharya's independent works to follow.
         </p>
         <p>
           The explanatory content in the Learn section and Glossary is original writing produced for

@@ -12,7 +12,7 @@ export default function GitaPage() {
         eyebrow="Library"
         title="Bhagavad Gita"
         sanskrit="भगवद्गीता"
-        lead="All eighteen chapters (discourses) are listed below. Chapters 1 and 2 are fully populated, verse by verse, as a working example; the rest will be added over time."
+        lead="All eighteen chapters (discourses) are fully populated below, verse by verse, in Devanagari, IAST transliteration, and English."
       />
       <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
         <ul className="divide-border border-border bg-surface divide-y rounded-xl border">
